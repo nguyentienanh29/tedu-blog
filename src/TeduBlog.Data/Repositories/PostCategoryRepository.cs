@@ -4,7 +4,6 @@ using TeduBlog.Core.Domain.Content;
 using TeduBlog.Core.Models;
 using TeduBlog.Core.Models.Content;
 using TeduBlog.Core.Repositories;
-using TeduBlog.Core.SeedWorks;
 using TeduBlog.Data.SeedWorks;
 
 
